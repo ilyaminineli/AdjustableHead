@@ -202,7 +202,7 @@ function ReferencePlate() {
   const [failed, setFailed] = useState(false)
   return failed
     ? <p className="border border-rule p-6 text-sm text-muted">The reference plate couldn’t load. The head rig is still available above.</p>
-    : <img src="/assets/df66901806dcd506.png" width={1536} height={1024} className="h-auto w-full border border-rule" alt="Eli Lab technical reference showing the anime head construction, front and profile views, eye states, and four head proportions." onError={() => setFailed(true)} />
+    : <img src="/assets/df66901806dcd506.png" width={1536} height={1024} className="h-auto w-full border border-rule" alt="eli_lab technical reference showing the anime head construction, front and profile views, eye states, and four head proportions." onError={() => setFailed(true)} />
 }
 
 export default function App() {
@@ -259,7 +259,7 @@ export default function App() {
         <div className="mx-auto flex min-h-16 max-w-[1336px] flex-wrap items-center justify-between gap-x-3 gap-y-1 px-4 py-2 sm:px-8 xl:px-11">
           <div className="flex items-center gap-3">
             <span className="grid size-9 place-items-center rounded-md bg-signal text-white"><Icon name="head" size={21}/></span>
-            <span className="font-mono text-sm font-semibold tracking-[.18em]">ELI LAB</span>
+            <span className="font-mono text-sm font-semibold tracking-[.18em]">eli_lab</span>
             <span className="hidden border-l border-rule pl-3 text-sm text-muted sm:inline">Component studies</span>
           </div>
           <a href="#reference" onClick={() => setPlate(true)} className={`${button} rounded-md bg-panel`}>
